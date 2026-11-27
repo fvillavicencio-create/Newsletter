@@ -7,7 +7,7 @@ Un espacio para mantenerse al tanto de la actualidad regulatoria, aprender sobre
 | | |
 |---|---|
 | **Frecuencia** | Cada 15 días, con calendario editorial definido |
-| **Audiencias** | Una sola edición para toda la base: clientes, prospectos y aliados |
+| **Audiencias** | Una sola edición para toda la base: clientes, prospectos y aliados (criterios en [segmentación](docs/segmentacion.md)) |
 | **Contenido** | Educación, noticias, blogs y recursos prácticos |
 | **Objetivo** | Fidelización, posicionamiento y generación de demos |
 

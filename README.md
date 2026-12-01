@@ -159,6 +159,7 @@ Criterios de selección, banco de contenidos y brief de edición: **[cómo se de
 ## Criterios editoriales
 
 - Lenguaje claro y aplicado; evitar tecnicismos sin explicar.
+- **Extensión máxima: 8 minutos de lectura** (unas 1,600 palabras en total). Las novedades van en una línea cada una, con un enlace.
 - Toda información regulatoria se valida con Cumplimiento y cita su fuente.
 - Casos de uso solo con información y cifras validadas por el cliente.
 - El contenido es informativo y no sustituye asesoría legal (incluido en el footer).
